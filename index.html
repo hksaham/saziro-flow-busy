@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#030909">
+<title>Too much traffic | Saziro Flow</title>
+<meta name="description" content="Saziro Flow is busier than usual. Please try again in a few hours.">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="hourglass.webp" as="image" fetchpriority="high">
+<link rel="preload" href="manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="scene.js"></script>
+</head>
+<body>
+<main>
+  <div class="stage">
+    <div class="aura" aria-hidden="true"></div>
+    <div class="scene" aria-hidden="true">
+      <img id="glass" src="hourglass.webp" alt="" fetchpriority="high" width="1080" height="1440">
+      <canvas></canvas>
+    </div>
+    <header>
+      <img src="brand.webp" width="540" height="153" alt="Saziro Flow">
+      <div class="settings">
+        <button id="audio" aria-label="Ambient sound" aria-pressed="false">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sound-label">Sound off</span>
+        </button>
+        <button id="motion" aria-label="Pause animation" title="Pause animation">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M7 5v10m6-10v10" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path class="play" d="M6 4 Q6 2.7 7.4 3.6L16 9.1 Q17.4 10 16 10.9L7.4 16.4Q6 17.3 6 16Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </header>
+    <section aria-labelledby="title">
+      <div class="eyebrow"><span class="signal"></span>Server busy</div>
+      <h1 id="title"><span>Too much</span> <span>traffic.</span></h1>
+      <p>Saziro Flow is busier than usual.<br>Please try again in a few hours.</p>
+      <a class="retry" href="" aria-label="Try again">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 10a8.5 8.5 0 1 0-1.9 7.3M20.5 4.6V10h-5.4"/></svg>
+        <span>Try again</span>
+      </a>
+      <span class="feedback" role="status"></span>
+    </section>
+    <button id="spin">
+      <span class="mouse" aria-hidden="true"></span>
+      <span class="hint">Scroll to spin</span>
+    </button>
+  </div>
+</main>
+</body>
+</html>
